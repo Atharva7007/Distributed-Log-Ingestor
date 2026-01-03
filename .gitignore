@@ -1,0 +1,22 @@
+# Binaries and executables
+/bin/
+*.exe
+*.test
+*.out
+
+# Local environment files (Sensitive data)
+.env
+
+# Go workspace file
+go.work
+
+# IDE settings (VS Code / JetBrains)
+.vscode/
+.idea/
+
+# OS system files
+.DS_Store
+Thumbs.db
+
+# Docker temporary files
+docker-compose.override.yml
